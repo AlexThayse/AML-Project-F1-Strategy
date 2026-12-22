@@ -1,0 +1,14 @@
+VIPER
+Course : Spa_2019 ; pilote : HAM ; tour : 25
+Itérations : 50 ; meilleure itération sur validation : 16
+Profondeur maximale de l’arbre retenu : 5
+Courses de test : 100 ; décisions : 4300
+
+Accuracy : 0.998140
+F1 pondéré par le nombre d’exemples : 0.998255
+Macro-F1 : 0.583022
+
+F1 par action :
+Rester : 0.999066
+A3 : 0.750000
+A4 : 0.000000

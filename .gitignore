@@ -1,0 +1,43 @@
+# Environnements Python et fichiers locaux
+.venv/
+venv/
+venv*/
+env/
+ENV/
+env.bak/
+.venv*/
+.env
+.env.*
+!.env.example
+!.env.sample
+/.aws/
+/.codex/
+
+# Caches Python et fichiers de test générés
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Fichiers de compilation et d'installation Python
+/build/
+/dist/
+*.egg-info/
+.eggs/
+pip-log.txt
+
+# Éditeurs et système
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+Desktop.ini

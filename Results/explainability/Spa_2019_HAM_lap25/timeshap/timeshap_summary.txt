@@ -1,0 +1,12 @@
+TimeSHAP
+Course : Spa_2019 ; pilote : HAM ; tour : 25
+Action expliquée : Rester (code 0)
+
+Score Q réel : 0.083226
+Score Q de référence (tour actuel) : -0.040811
+
+MAE du test de perturbations : 0.040848
+Nombre de décisions évaluées : 100
+Scores Q du DRQN sur les observations modifiées : min -0.971502 ; max 0.941805
+Écart-type de ces scores : 0.377064
+Rapport MAE / écart-type de ces scores : 0.108333

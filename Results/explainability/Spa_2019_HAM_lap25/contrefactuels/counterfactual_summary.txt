@@ -1,0 +1,10 @@
+Contrefactuels
+Course : Spa_2019 ; pilote : HAM ; tour : 25
+Courses de test : 100
+Recherches : 100
+Solutions trouvées : 46
+Alternatives introuvables : 54
+Taux de solutions trouvées : 46.00 %
+
+Variables modifiées (moyenne sur 46 solutions) : 1.500000
+Distance (moyenne sur 46 solutions) : 1.500000

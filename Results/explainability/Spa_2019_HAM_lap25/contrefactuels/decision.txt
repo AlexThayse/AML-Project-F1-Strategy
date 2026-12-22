@@ -1,0 +1,13 @@
+Arbre utilisé : ../viper/tree.txt
+Règles de la décision initiale : ../viper/decision_path.png
+
+Décision du DRQN : Rester
+Décision de l’arbre : Rester
+
+Alternative de l’arbre : A3
+Statut SC/VSC : vert → VSC récente
+Voiture proche derrière : oui → non
+Distance : 2.00000. DRQN sur le dernier état modifié : A3.
+
+Alternative de l’arbre : A4
+Aucune feuille admissible pour cette action.

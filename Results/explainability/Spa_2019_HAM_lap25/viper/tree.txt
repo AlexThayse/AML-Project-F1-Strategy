@@ -1,0 +1,10 @@
+|--- Statut SC/VSC <= 0.500000
+|   |--- class: 0
+|--- Statut SC/VSC >  0.500000
+|   |--- Statut SC/VSC <= 1.500000
+|   |   |--- Voiture proche derrière <= 0.500000
+|   |   |   |--- class: 1
+|   |   |--- Voiture proche derrière >  0.500000
+|   |   |   |--- class: 0
+|   |--- Statut SC/VSC >  1.500000
+|   |   |--- class: 0
