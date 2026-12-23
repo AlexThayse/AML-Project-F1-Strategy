@@ -181,8 +181,8 @@ class RaceAnalysis(object):
         tmp_int = pd.DataFrame(ints, columns=['int'], index=driver_initials)
         tmp_best_t_lap = pd.DataFrame(best_t_laps, columns=['best_t_lap'], index=driver_initials)
         tmp_no_laps = pd.DataFrame(no_laps, columns=['no_laps'], index=driver_initials, dtype=int)
-        tmp_status = pd.DataFrame(status, columns=['status'], index=driver_initials, dtype=np.str)
-        tmp_strategy_info = pd.DataFrame(strategy_info, columns=['strategy_info'], index=driver_initials, dtype=np.str)
+        tmp_status = pd.DataFrame(status, columns=['status'], index=driver_initials, dtype=str)
+        tmp_strategy_info = pd.DataFrame(strategy_info, columns=['strategy_info'], index=driver_initials, dtype=str)
         result = pd.concat((tmp_pos, tmp_carno, tmp_t_race, tmp_gap, tmp_int, tmp_best_t_lap, tmp_no_laps,
                             tmp_status, tmp_strategy_info), axis=1)
 
